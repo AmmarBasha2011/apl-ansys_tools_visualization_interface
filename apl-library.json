@@ -1,20 +1,20 @@
 {
-  "name": "ansys_tools_visualization_interface",
-  "package": "ansys-tools-visualization-interface",
-  "version": "1.0.0",
-  "title": "مكتبة ansys_tools_visualization_interface — مكتبة ansys للغة APL للغة APL",
-  "description": "مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة ansys.",
-  "entry": "ansys_tools_visualization_interface_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ansys-tools-visualization-interface"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ansys_tools_visualization_interface"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ansys_tools_visualization_interface"
+ "name": "ansys_tools_visualization_interface",
+ "package": "ansys-tools-visualization-interface",
+ "version": "1.0.0",
+ "title": "مكتبة ansys_tools_visualization_interface للغة APL",
+ "description": "مكتبة ansys للغة APL. كلمات عربية للغة APL تلف حزمة ansys.",
+ "entry": "ansys_tools_visualization_interface_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ansys-tools-visualization-interface"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ansys_tools_visualization_interface"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ansys_tools_visualization_interface"
 }
